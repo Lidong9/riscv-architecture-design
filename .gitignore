@@ -1,0 +1,21 @@
+# Vivado Logy a dočasné soubory
+*.jou
+*.log
+*.str
+*.dcp
+*.wdb
+*.vcd
+*.pb
+*.wcfg
+
+# Vivado vygenerované složky
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# Operační systém a ostatní
+.DS_Store
+Thumbs.db
